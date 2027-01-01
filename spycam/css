@@ -1,6 +1,0 @@
-spycam/
-├─ package.json        （npm init -y && npm i express ws）
-├─ server.js
-└─ public/
-   ├─ z.html           ← 監視される人用URL  /z
-   └─ x.html           ← ホスト用URL        /x
